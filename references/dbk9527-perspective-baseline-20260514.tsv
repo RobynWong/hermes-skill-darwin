@@ -1,0 +1,2 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-14T19:01	baseline	dbk9527-perspective	-	79.3	baseline	-	初始评估（结构47.5 + 实测7.3加权）	full_test

@@ -1,0 +1,4 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-14T20:01	baseline	dbk9527-perspective	-	79.3	baseline	-	初始评估	full_test
+2026-05-14T20:15	05fd483	dbk9527-perspective	4.5	9	retain	止损场景专用模板	规则6补充：追问→双止损位→大镖客语气	full_test
+2026-05-14T20:25	4382eae	dbk9527-perspective	7	9	retain	资源整合度	统一路径：实时数据OKX+来源路径+Windows编码方案	dry_run
